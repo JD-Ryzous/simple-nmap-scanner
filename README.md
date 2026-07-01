@@ -151,7 +151,7 @@ Includes:
 
 ---
 
-## 📄 Reports
+## 📄 Reports.  
 
 All scan results are automatically saved in:
 
