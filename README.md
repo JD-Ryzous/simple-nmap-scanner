@@ -134,7 +134,7 @@ Attempts to identify the target operating system.
 
 ---
 
-### Full Scan
+### Full Scan.
 
 ```bash
 nmap -A target
